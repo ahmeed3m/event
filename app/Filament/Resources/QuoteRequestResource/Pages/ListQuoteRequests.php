@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\PageResource\Pages;
+namespace App\Filament\Resources\QuoteRequestResource\Pages;
 
-use App\Filament\Resources\PageResource;
+use App\Filament\Resources\QuoteRequestResource;
 use Filament\Actions;
 use Filament\Resources\Pages\ListRecords;
 
-class ListPages extends ListRecords
+class ListQuoteRequests extends ListRecords
 {
-    protected static string $resource = PageResource::class;
+    protected static string $resource = QuoteRequestResource::class;
 
     protected function getHeaderActions(): array
     {
